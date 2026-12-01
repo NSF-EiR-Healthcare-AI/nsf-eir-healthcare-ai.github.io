@@ -1,0 +1,5 @@
+[
+  {"id":"evidence","label":"Evidence","title":"Evidence-Grounded and Reliable LLMs","summary":"Connect model outputs to relevant clinical evidence and investigate factual reliability in healthcare settings.","tasks":["Ground responses in relevant clinical evidence.","Study ways to identify and report unsupported claims."]},
+  {"id":"compliance","label":"Compliance","title":"Compliance-Aware Multi-Agent Systems","summary":"Study how AI agents can coordinate healthcare tasks while respecting privacy, secure information sharing, and applicable requirements.","tasks":["Explore privacy-aware information sharing across agents.","Examine ways to represent compliance constraints in AI-assisted workflows."]},
+  {"id":"oversight","label":"Oversight","title":"Human-in-the-Loop AI","summary":"Investigate how uncertainty and risk can guide review, escalation, and remediation.","tasks":["Study uncertainty quantification and risk-aware monitoring.","Examine when people should review, intervene in, or correct AI outputs."]}
+]

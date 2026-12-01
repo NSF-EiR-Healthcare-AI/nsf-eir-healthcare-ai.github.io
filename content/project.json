@@ -1,0 +1,15 @@
+{
+  "title": "Trustworthy AI for Healthcare",
+  "subtitle": "Evidence-Grounded, Compliant, Human-in-the-Loop",
+  "award": "2602903",
+  "funding": "$699,999",
+  "period": "October 1, 2026 – September 30, 2029",
+  "description": "Tuskegee University and the University of North Texas are investigating how healthcare AI can ground its outputs in evidence, respect privacy and compliance requirements, and support human judgment.",
+  "announcement": "https://www.tuskegee.edu/news/2026/08/Tuskegee-University-Awarded-Nearly-700%2C000-NSF-Grant-to-Advance-Trustworthy-Artificial-Intelligence-in-Healthcare.html",
+  "institutions": [
+    {"name":"Tuskegee University","role":"Lead institution","url":"https://www.tuskegee.edu/"},
+    {"name":"University of North Texas","role":"Collaborating institution","url":"https://www.unt.edu/"}
+  ],
+  "contact": {"name":"Dr. Baiyun Chen","role":"Principal Investigator","email":"","profile":""},
+  "hero": {"base":"https://images.pexels.com/photos/5327654/pexels-photo-5327654.jpeg","credit":"https://www.pexels.com/photo/healthcare-professionals-working-on-their-gadgets-while-sitting-next-to-each-other-5327654/","alt":"Two healthcare professionals reviewing information on a laptop and tablet"}
+}
