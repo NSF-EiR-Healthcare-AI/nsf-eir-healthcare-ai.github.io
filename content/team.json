@@ -1,17 +1,12 @@
 [
   {
-    "group": "Lead Principal Investigator",
+    "group": "PI and Co-PIs",
     "people": [
       {
         "name": "Dr. Baiyun Chen",
         "institution": "Tuskegee University",
         "role": "Lead PI"
-      }
-    ]
-  },
-  {
-    "group": "Co-Principal Investigators",
-    "people": [
+      },
       {
         "name": "Dr. Fan Wu",
         "institution": "Tuskegee University",
@@ -21,12 +16,7 @@
         "name": "Dr. Kai Koong",
         "institution": "Tuskegee University",
         "role": "Co-Principal Investigator"
-      }
-    ]
-  },
-  {
-    "group": "Site Principal Investigators",
-    "people": [
+      },
       {
         "name": "Dr. Yunhe Feng",
         "institution": "University of North Texas",
@@ -65,7 +55,7 @@
     ]
   },
   {
-    "group": "Project Evaluator",
+    "group": "Evaluator",
     "people": [
       {
         "name": "Dr. Jung Won Hur",
@@ -73,9 +63,5 @@
         "role": "Education Evaluation"
       }
     ]
-  },
-  {
-    "group": "Graduate and Undergraduate Researchers",
-    "people": []
   }
 ]
