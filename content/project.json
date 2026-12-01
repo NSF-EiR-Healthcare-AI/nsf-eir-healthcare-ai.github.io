@@ -57,17 +57,24 @@
         "name": "Auburn University",
         "url": "https://www.auburn.edu/",
         "logo": "/assets/auburn-collaboration.png"
-      },
-      {
-        "name": "Baylor University",
-        "url": "https://www.baylor.edu/",
-        "logo": "https://brand.web.baylor.edu/sites/g/files/ecbvkj261/files/2021-01/Baylor%20Brand%20Mark%20-%20Horizontal.png"
       }
     ],
     "sponsor": {
       "name": "U.S. National Science Foundation (NSF)",
       "url": "https://www.nsf.gov/",
       "logo": "/assets/nsf-collaboration.png"
-    }
+    },
+    "consultantAffiliations": [
+      {
+        "name": "Baylor College of Medicine",
+        "url": "https://www.bcm.edu/",
+        "logo": "/assets/bcm-collaboration.png"
+      },
+      {
+        "name": "Texas Children’s Hospital",
+        "url": "https://www.texaschildrens.org/",
+        "logo": "https://www.texaschildrens.org/sites/tc/files/uploads/documents/logos/02_TxChildrensHospital/TCH-Vert/TCH-Vert-Stacked-4c-20240102.png"
+      }
+    ]
   }
 }

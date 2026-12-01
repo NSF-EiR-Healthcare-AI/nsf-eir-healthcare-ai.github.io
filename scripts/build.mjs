@@ -31,9 +31,9 @@ const callout = (title, text) => '<article class="panel"><h3>' + e(title) + '</h
 const section = (title, content, cls = '') => '<section class="section ' + cls + '"><div class="wrap"><h2>' + e(title) + '</h2>' + content + '</div></section>';
 const inner = (title, description) => '<header class="inner"><div class="wrap"><h1>' + e(title) + '</h1><p>' + e(description) + '</p></div></header>';
 const collaboration = () => {
-  const { lead, partners, sponsor } = project.collaboration;
+  const { lead, partners, consultantAffiliations, sponsor } = project.collaboration;
   return '<section class="collaboration-strip tinted" aria-label="Institutional Collaboration"><div class="wrap collaboration-logos">' +
-    [lead, ...partners, sponsor].map(({ name, url, logo }) => {
+    [lead, ...partners, ...consultantAffiliations, sponsor].map(({ name, url, logo }) => {
       const source = logo.startsWith('/assets/')
         ? 'data:image/png;base64,' + readFileSync(join(root, logo), 'base64')
         : safe(logo);
