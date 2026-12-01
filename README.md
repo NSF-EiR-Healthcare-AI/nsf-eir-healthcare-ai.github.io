@@ -8,7 +8,7 @@ Open the relevant JSON file under `content/`, click the pencil, and create a bra
 
 | File | How to update |
 | --- | --- |
-| `project.json` | Update award details, institution URLs, the approved project contact, or the homepage photo and credit. Only add a designated public project email. |
+| `project.json` | Update award details, institution URLs, the approved project contacts, or the homepage photo and credit. Only add a designated public project email. |
 | `news.json` | Add an object with `date` (YYYY-MM-DD), `type`, `title`, `summary`, and optional `url`. The two most recent entries appear on Home. |
 | `publications.json` | Add only verified publications. Fields are `year` (number), `topic`, `type`, `title`, `authors`, and `venue`. Optional fields are `url`, `doi`, `pdf`, `code`, `dataset`, and `bibtex`. Entries are grouped by year and topic. |
 | `team.json` | Add or remove a person in the matching group's `people` array. Supply `name`, `role`, and `institution`. Optional approved fields are `title`, `interests`, `photo`, and `url`. Obtain approval before listing students or photos. |
@@ -39,4 +39,4 @@ For a future custom domain, configure DNS and HTTPS in **Settings → Pages** an
 
 ## Content awaiting confirmation
 
-Add the designated project contact and verified NSF award record link when confirmed. Add publications, resources, student profiles, and institutional headshots only when approved. The existing kickoff listing is based on the confirmed November 30, 2026 project event.
+Add a designated project inbox and the verified NSF award record link when confirmed. Add publications, resources, student profiles, and institutional headshots only when approved. The existing kickoff listing is based on the confirmed November 30, 2026 project event.

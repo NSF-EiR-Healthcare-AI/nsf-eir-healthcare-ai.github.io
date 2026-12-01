@@ -7,9 +7,36 @@
   "description": "Tuskegee University and the University of North Texas are investigating how healthcare AI can ground its outputs in evidence, respect privacy and compliance requirements, and support human judgment.",
   "announcement": "https://www.tuskegee.edu/news/2026/08/Tuskegee-University-Awarded-Nearly-700%2C000-NSF-Grant-to-Advance-Trustworthy-Artificial-Intelligence-in-Healthcare.html",
   "institutions": [
-    {"name":"Tuskegee University","role":"Lead institution","url":"https://www.tuskegee.edu/"},
-    {"name":"University of North Texas","role":"Collaborating institution","url":"https://www.unt.edu/"}
+    {
+      "name": "Tuskegee University",
+      "role": "Lead institution",
+      "url": "https://www.tuskegee.edu/"
+    },
+    {
+      "name": "University of North Texas",
+      "role": "Collaborating institution",
+      "url": "https://www.unt.edu/"
+    }
   ],
-  "contact": {"name":"Dr. Baiyun Chen","role":"Principal Investigator","email":"","profile":""},
-  "hero": {"base":"https://images.pexels.com/photos/5327654/pexels-photo-5327654.jpeg","credit":"https://www.pexels.com/photo/healthcare-professionals-working-on-their-gadgets-while-sitting-next-to-each-other-5327654/","alt":"Two healthcare professionals reviewing information on a laptop and tablet"}
+  "hero": {
+    "base": "https://images.pexels.com/photos/5327654/pexels-photo-5327654.jpeg",
+    "credit": "https://www.pexels.com/photo/healthcare-professionals-working-on-their-gadgets-while-sitting-next-to-each-other-5327654/",
+    "alt": "Two healthcare professionals reviewing information on a laptop and tablet"
+  },
+  "contacts": [
+    {
+      "name": "Dr. Baiyun Chen",
+      "role": "Lead PI",
+      "institution": "Tuskegee University",
+      "email": "bchen@tuskegee.edu",
+      "profile": "https://www.tuskegee.edu/academics/colleges-schools/cbis/computer-science.html"
+    },
+    {
+      "name": "Dr. Yunhe Feng",
+      "role": "UNT Site PI",
+      "institution": "University of North Texas",
+      "email": "Yunhe.Feng@unt.edu",
+      "profile": "https://engineering.unt.edu/people/yunhe-feng.html"
+    }
+  ]
 }
