@@ -30,37 +30,16 @@ const photo = width => project.hero.base + '?auto=compress&cs=tinysrgb&w=' + wid
 const callout = (title, text) => '<article class="panel"><h3>' + e(title) + '</h3><p>' + e(text) + '</p></article>';
 const section = (title, content, cls = '') => '<section class="section ' + cls + '"><div class="wrap"><h2>' + e(title) + '</h2>' + content + '</div></section>';
 const inner = (title, description) => '<header class="inner"><div class="wrap"><h1>' + e(title) + '</h1><p>' + e(description) + '</p></div></header>';
-const institutionCard = ({ name, url, logo }) => `
-  <a class="collaboration-card" href="${safe(url)}">
-    <span class="collaboration-mark"><img src="${safe(logo)}" alt="" loading="lazy" decoding="async"></span>
-    <span>${e(name)}</span>
-  </a>`;
 const collaboration = () => {
-  const { summary, lead, partners, sponsor } = project.collaboration;
-  return `<p class="intro">${e(summary)}</p>
-    <div class="collaboration-layout">
-      <div class="collaboration-group collaboration-lead">
-        <h3>Lead Institution</h3>
-        ${institutionCard(lead)}
-      </div>
-      <div class="collaboration-group">
-        <h3>Collaborating Institutions</h3>
-        <div class="collaboration-partners">${partners.map(institutionCard).join('')}</div>
-      </div>
-    </div>
-    <div class="collaboration-funding">
-      <div class="collaboration-group">
-        <h3>Funding Agency</h3>
-        ${institutionCard(sponsor)}
-      </div>
-      <div class="collaboration-group">
-        <h3>Project Period</h3>
-        <p>${e(project.period)}</p>
-        <p>${external(project.announcement, 'Tuskegee University award announcement')}</p>
-      </div>
-    </div>`;
+  const { lead, partners, sponsor } = project.collaboration;
+  return '<section class="collaboration-strip tinted" aria-label="Institutional Collaboration"><div class="wrap collaboration-logos">' +
+    [lead, ...partners, sponsor].map(({ name, url, logo }) => {
+      const source = logo.startsWith('/assets/')
+        ? 'data:image/png;base64,' + readFileSync(join(root, logo), 'base64')
+        : safe(logo);
+      return `<a href="${safe(url)}"><img src="${source}" alt="${e(name)}" loading="lazy" decoding="async"></a>`;
+    }).join('') + '</div></section>';
 };
-
 const institutions = () => '<div class="institutions">' + project.institutions.map(x =>
   '<article><p class="eyebrow">' + e(x.role) + '</p><h3>' + external(x.url,x.name) + '</h3></article>'
 ).join('') + '</div>';
@@ -79,11 +58,11 @@ function render(slug, body) {
 }
 const pubStatus = '<p class="empty">Project-supported publications will be listed here as they become publicly available.</p>';
 const home = `<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="eyebrow">NSF Excellence in Research · Award ${e(project.award)}</p><h1>${e(project.title)}</h1><p class="subtitle">${e(project.subtitle)}</p><p class="lede">Advancing trustworthy, evidence-grounded, and privacy-conscious AI systems for safer healthcare applications.</p><div class="actions">${link('/research/','Explore our research','button')}${link('/team/','Meet our team','button secondary')}</div></div><figure><img src="${e(photo(960))}" srcset="${e(photo(560))} 560w, ${e(photo(960))} 960w, ${e(photo(1400))} 1400w" sizes="(max-width: 760px) 100vw, 50vw" width="1200" height="800" fetchpriority="high" alt="${e(project.hero.alt)}"><figcaption>Illustrative clinical collaboration · ${external(project.hero.credit,'Photo credit')}</figcaption></figure></div></section>
-<section class="stats" aria-label="Project at a glance"><dl class="wrap"><div><dt>NSF funding</dt><dd>${e(project.funding)}</dd></div><div><dt>Project duration</dt><dd>3 years</dd></div><div><dt>Research thrusts</dt><dd>${research.length}</dd></div><div><dt>Core universities</dt><dd>${project.institutions.length}</dd></div></dl></section>
+<section class="stats" aria-label="Project at a glance"><dl class="wrap"><div><dt>NSF funding</dt><dd>${e(project.funding)}</dd></div><div><dt>Project period</dt><dd class="project-period">${e(project.period)}</dd></div><div><dt>Research thrusts</dt><dd>${research.length}</dd></div><div><dt>Core universities</dt><dd>${project.institutions.length}</dd></div></dl></section>
 ${section('Research vision', '<p class="intro">' + e(project.description) + '</p><p class="intro">The project also supports student research training and strengthens research capacity across both universities.</p><div class="grid">' + research.map(x => '<article class="panel"><p class="eyebrow">' + e(x.label) + '</p><h3>' + link('/research/#' + x.id,x.title) + '</h3><p>' + e(x.summary) + '</p></article>').join('') + '</div>')}
 ${section('Latest news', entries(latest.slice(0,2)) + '<p>' + link('/news/','All news and events') + '</p>','tinted')}
 ${section('Featured publications', (papers.length ? papers.slice(0,2).map(publication).join('') : pubStatus) + '<p>' + link('/publications/','Publications') + '</p>')}
-${section('Institutional Collaboration', collaboration(), 'tinted')}`;
+${collaboration()}`;
 const researchPage = inner('Research','Three research thrusts connect evidence, privacy and compliance, and human oversight.') +
   section('Research framework','<p class="intro">The project studies how a healthcare AI output can be grounded in evidence, checked against relevant requirements, and reviewed by a person when uncertainty or risk warrants it.</p><div class="pills">' + research.map(x => link('#'+x.id,x.label)).join('') + '</div>') +
   research.map(x => '<section class="section thrust" id="' + e(x.id) + '"><div class="wrap"><p class="eyebrow">Planned research</p><h2>' + e(x.title) + '</h2><p class="intro">' + e(x.summary) + '</p><ul>' + x.tasks.map(task => '<li>' + e(task) + '</li>').join('') + '</ul></div></section>').join('') +

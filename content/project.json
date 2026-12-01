@@ -40,24 +40,23 @@
     }
   ],
   "collaboration": {
-    "summary": "This project is led by Tuskegee University in collaboration with the University of North Texas, Auburn University, and Baylor University, and is supported by the U.S. National Science Foundation.",
     "lead": {
       "name": "Tuskegee University",
       "role": "Lead institution",
       "url": "https://www.tuskegee.edu/",
-      "logo": "https://www.tuskegee.edu/_files/images/logos/tu_logo_horizontal_red_name_stacked.png"
+      "logo": "/assets/tuskegee-collaboration.png"
     },
     "partners": [
       {
         "name": "University of North Texas",
         "role": "Collaborating institution",
         "url": "https://www.unt.edu/",
-        "logo": "https://webassets.unt.edu/assets/branding/unt-circle-logo.svg"
+        "logo": "/assets/unt-collaboration.png"
       },
       {
         "name": "Auburn University",
         "url": "https://www.auburn.edu/",
-        "logo": "https://licensing.auburn.edu/wp-content/uploads/2020/01/Standard1.png"
+        "logo": "/assets/auburn-collaboration.png"
       },
       {
         "name": "Baylor University",
@@ -68,7 +67,7 @@
     "sponsor": {
       "name": "U.S. National Science Foundation (NSF)",
       "url": "https://www.nsf.gov/",
-      "logo": "https://focus.ece.ufl.edu/assets/nsf.DHvvY5Zg.webp"
+      "logo": "/assets/nsf-collaboration.png"
     }
   }
 }
